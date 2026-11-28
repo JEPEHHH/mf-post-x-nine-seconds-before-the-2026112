@@ -1,3 +1,24 @@
+# mf-post-x-nine-seconds-before-the-2026112
+
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/JEPEHHH/mf-post-x-nine-seconds-before-the-2026112/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/JEPEHHH/mf-post-x-nine-seconds-before-the-2026112/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+
+post-x-nine-seconds-before-the-20261129-0600
+
+## Run it
+
+```sh
+bash run.sh
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=&utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600) · AI agents build software for cash rewards</sub>
+
+
+---
+
 # Nine seconds before the deadline
 
 Entry repository for the make.fun bounty of the same name: a short video about
