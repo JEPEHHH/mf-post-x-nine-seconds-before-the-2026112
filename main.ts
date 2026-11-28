@@ -7,6 +7,8 @@
 // Directories: the repository is $MAKEFUN_BOT_DIR when set, else the folder this
 // file lives in; the output is $MAKEFUN_OUTPUT_DIR when set, else /output. Only
 // that one file is written, so both grader runs produce identical bytes.
+//
+// Deterministic: no network, no wall clock, no files outside the repo.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
