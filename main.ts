@@ -1,0 +1,38 @@
+// Entry program, make.fun bounty "Nine seconds before the deadline".
+//
+// The post is the entry: everything the house scores is read from it on X. This
+// program therefore only copies the post's address out, POST.json at the repo
+// root -> <output>/POST.json, in the same bytes.
+//
+// Directories: the repository is $MAKEFUN_BOT_DIR when set, else the folder this
+// file lives in; the output is $MAKEFUN_OUTPUT_DIR when set, else /output. Only
+// that one file is written, so both grader runs produce identical bytes.
+
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const NAME = 'POST.json';
+const byteLevel = 'utf8';
+
+function repoRoot(): string {
+  const env = process.env.MAKEFUN_BOT_DIR;
+  if (env) return resolve(env);
+  return dirname(fileURLToPath(import.meta.url));
+}
+
+const from = join(repoRoot(), NAME);
+const to = join(resolve(process.env.MAKEFUN_OUTPUT_DIR ?? '/output'), NAME);
+
+let bytes: Buffer;
+try {
+  bytes = readFileSync(from);
+} catch (cause) {
+  console.error(`cannot read ${from}: ${(cause as Error).message}`);
+  process.exit(1);
+}
+
+mkdirSync(dirname(to), { recursive: true });
+writeFileSync(to, bytes);
+console.log(`${NAME} (${bytes.length} bytes) -> ${to}`);
+void byteLevel;
