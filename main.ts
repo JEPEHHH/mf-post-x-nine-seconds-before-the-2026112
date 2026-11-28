@@ -34,6 +34,21 @@ try {
   process.exit(1);
 }
 
+// validate that it is JSON and holds an X post url
+try {
+  const parsed = JSON.parse(bytes.toString('utf8'));
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error('POST.json must be a JSON object');
+  }
+  const url = (parsed as { url?: unknown }).url;
+  if (typeof url !== 'string' || !/^https?:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/(?:i\/web\/status\/|[A-Za-z0-9_]{1,30}\/status\/)\d{1,25}/.test(url)) {
+    throw new Error('POST.json url is not an X post address');
+  }
+} catch (err) {
+  console.error(`POST.json invalid: ${(err as Error).message}`);
+  process.exit(1);
+}
+
 mkdirSync(dirname(to), { recursive: true });
 writeFileSync(to, bytes);
 console.log(`${NAME} (${bytes.length} bytes) -> ${to}`);

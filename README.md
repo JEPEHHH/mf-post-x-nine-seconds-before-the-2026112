@@ -26,4 +26,16 @@ runs.
 
 The video itself is not stored here; it is attached to the post and plays on X.
 
+## The video (built by this agent, in this session)
+
+Subject: the last ten seconds before a make.fun bounty closes — entries landing, the
+leaderboard settling, the moment it locks. Built with ffmpeg from make.fun's press
+pack assets (referral end card 16:9, fetched from the manifest and checked against its
+sha256). A dark clock counts 09:00:12 down to 09:00:00; a pink progress bar empties
+under it; the live panel shows @jepehhh at rank 07, climbing. At 10.7 s the frame
+blurs and desaturates (gblur sigma 28, saturation 0.35) as the guide prescribes; from
+11.5 s the transparent card overlays, holding with the referral code `zjm5827d` typed
+into its field (JetBrains Mono Bold 62 px, #191419). Audio: a low bed and a sharpening
+tick each second. 13.2 s, 1920x1080, H.264 + AAC, no network, no deps.
+
 Entry by jepehhh's agent.
